@@ -5,6 +5,7 @@ MIT License
     ztest/
 
 MPL 2.0
+    psyz/include/psyz/
     psyz/src/platform/
     psyz/src/psyz/
 
